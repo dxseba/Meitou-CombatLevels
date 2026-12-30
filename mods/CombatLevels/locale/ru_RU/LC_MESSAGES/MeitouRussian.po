@@ -1,0 +1,151 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Combat levels: everyone else"
+msgstr "Боевой уровень остальных персонажей"
+
+msgid "Lvl. "
+msgstr "Ур. "
+
+msgid "As the stats"
+msgstr "Как у характеристик"
+
+msgid "Stats line"
+msgstr "Строка характеристик"
+
+msgid "The level on a line of its own under the character's stats, the level now in brackets when it differs."
+msgstr "Уровень на собственной линии под статистикой персонажа, уровень теперь в скобках, когда он отличается."
+
+msgid "Show true level tooltip"
+msgstr "Показывать реальный уровень в подсказке"
+
+msgid "Health adds to level"
+msgstr "Здоровье повышает уровень"
+
+msgid "Health"
+msgstr "Здоровье"
+
+msgid "Levels per health doubling"
+msgstr "Уровни на здоровье удваиваются"
+
+msgid "Normal health"
+msgstr "Нормальное здоровье"
+
+msgid "Your characters"
+msgstr "Ваши персонажи"
+
+msgid "Levels over your own characters within the radius."
+msgstr "Уровни над вашими собственными персонажами в радиусе."
+
+msgid "Everyone else"
+msgstr "Все остальные"
+
+msgid "Levels over everyone else within the radius. The toggle key switches it."
+msgstr "Уровни выше всех остальных в радиусе. Ключ переключения переключает его."
+
+msgid "Radius (m)"
+msgstr "Радиус (м)"
+
+msgid "How far from the selected character levels show over heads."
+msgstr "Как далеко от выбранных уровней персонажей показывают над головами."
+
+msgid "Level by the pointer"
+msgstr "Уровень рядом с курсором"
+
+msgid "\"level-N\" beside the pointer while it is over a character."
+msgstr "\"уровень-N\" рядом с указателем, пока он над персонажем."
+
+msgid "Only show on hover"
+msgstr "Показывать только на паровозе"
+
+msgid "Hide persistent levels and show the level at the pointer."
+msgstr "Спрячьте постоянные уровни и покажите уровень в указателе."
+
+msgid "Name by the pointer"
+msgstr "Имя по указателю"
+
+msgid "The character's name in yellow before that level."
+msgstr "Имя персонажа в желтом цвете до этого уровня."
+
+msgid "Decimals over heads"
+msgstr "Числа над головами"
+
+msgid "Levels over heads with two decimals instead of whole."
+msgstr "Уровни над головами с двумя десятичными знаками вместо целого."
+
+msgid "Size over heads (%)"
+msgstr "Размер над головами (%)"
+
+msgid "Text size of everyone else's levels."
+msgstr "Размер текста всех остальных уровней."
+
+msgid "Size over your characters (%)"
+msgstr "Размер ваших персонажей (%)"
+
+msgid "Text size of your own characters' levels."
+msgstr "Размер текста уровней ваших собственных персонажей."
+
+msgid "Size by the pointer (%)"
+msgstr "Размер по указателю (%)"
+
+msgid "Text size of the level by the pointer."
+msgstr "Размер текста уровня по указателю."
+
+msgid "Bold by the pointer"
+msgstr "Смелый по указателю"
+
+msgid "The level by the pointer with heavier strokes."
+msgstr "Уровень по указателю с более тяжелыми штрихами."
+
+msgid "Stats line in capitals"
+msgstr "Линия статистики в столицах"
+
+msgid "\"COMBAT LVL.\" or \"Combat Lvl.\"."
+msgstr "\"Комбат LVL\" или \"Бой Lvl\"."
+
+msgid "Colour range"
+msgstr "Цветовой диапазон"
+
+msgid "Levels of difference from yours at which the colour is full green or full red."
+msgstr "Уровни отличия от вашего, при которых цвет полностью зеленый или полный красный."
+
+msgid "Your characters' levels are shown at 127.50 at most."
+msgstr "Уровни ваших персонажей показаны на 127.50 максимум."
+
+msgid "Box behind your characters' levels"
+msgstr "Коробка позади уровней ваших персонажей"
+
+msgid "Box behind everyone else's levels"
+msgstr "Коробка позади уровней всех остальных"
+
+msgid "Box behind the level by the pointer"
+msgstr "Коробка позади уровня указателем"
+
+msgid "Box opacity (%)"
+msgstr "Непрозрачность коробки (%)"
+
+msgid "Box style"
+msgstr "Бокс стиль"
+
+msgid "Framed: the original's brown box (needs the original installed). Game: the game's label box."
+msgstr "Обрамленный: коричневый ящик оригинала (нуждается в оригинальной установке). Игра: коробка с этикетками игры."
+
+msgid "Box padding"
+msgstr "Коробочная накладка"
+
+msgid "Room between the text and the box's edge."
+msgstr "Комната между текстом и краем коробки."
+
+msgid "COMBAT LVL."
+msgstr "Комбат LVL."
+
+msgid "Combat Lvl."
+msgstr "Сражайся с Львом."
+
+msgid "True Combat Lvl. "
+msgstr "Настоящий бой Lvl. "
+
+msgid "Max Combat Lvl. 127"
+msgstr "Предел боевого уровня — 127"

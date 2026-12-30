@@ -23,6 +23,7 @@ public sealed class CombatLevelsMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         string? original = OriginalFolder.Find(context);
         var group = context.AddSettings(Settings);
         var board = new LevelBoard();

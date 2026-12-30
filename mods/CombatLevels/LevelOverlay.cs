@@ -193,7 +193,7 @@ sealed class LevelOverlay(LevelBoard board, LevelSettings settings)
             : (CombatMath.Hundredths(shown) / 100).ToString(CultureInfo.InvariantCulture);
         float scale = (c.IsPlayer ? settings.SquadSize : settings.OverheadSize) / 100f;
         bool boxed = c.IsPlayer ? settings.SquadBackground : settings.NpcBackground;
-        return new Overhead(at, "Lvl. " + number, ColourOf(c.Id, level, c.IsPlayer, Mine?.True), scale, boxed);
+        return new Overhead(at, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Ур. " : "Lvl. ") + number, ColourOf(c.Id, level, c.IsPlayer, Mine?.True), scale, boxed);
     }
 
     /// <summary>
@@ -206,7 +206,7 @@ sealed class LevelOverlay(LevelBoard board, LevelSettings settings)
         long whole = (long)Shown(level.True, c.IsPlayer);
         var colour = Me is null ? CombatMath.Colour(0, settings.ColourRange) : ColourOf(id, level.True, c.IsPlayer, Mine?.True);
         string? name = settings.HoverName && c.Name.Length > 0 ? NameText(c.Name) : null;
-        return new PointerLevel(frame.Pointer, name, "level-" + whole.ToString(CultureInfo.InvariantCulture), colour, settings.HoverSize / 100f);
+        return new PointerLevel(frame.Pointer, name, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "ур. " : "level-") + whole.ToString(CultureInfo.InvariantCulture), colour, settings.HoverSize / 100f);
     }
 
     /// <summary>
